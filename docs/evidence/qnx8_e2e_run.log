@@ -1,0 +1,386 @@
+MotorGuard-QNX RT Loop started (QNX timer_create + MsgReceivePulse @ 100ms, 35 ticks)
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0001 (100ms, jitter=274us)
+ STATE  : HEALTHY         | HEALTH: 100% [####################]
+ SENSOR : RPM=1746.0 | I= 10.00 A | TEMP= 48.0 C | VIB= 1.20 mm/s | SB= -39.4 dB
+ ALERTS : NONE
+ MODBUS : unit=1 | reg[RPM]=1746 reg[I_cA]=1000 reg[T_dC]=480 reg[HLTH]=100 reg[ALRT]=0x0000
+ RECENT EVENT LOG (1/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0002 (100ms, jitter=236us)
+ STATE  : HEALTHY         | HEALTH: 100% [####################]
+ SENSOR : RPM=1746.0 | I= 10.00 A | TEMP= 48.0 C | VIB= 1.20 mm/s | SB= -40.7 dB
+ ALERTS : NONE
+ MODBUS : unit=1 | reg[RPM]=1746 reg[I_cA]=1000 reg[T_dC]=480 reg[HLTH]=100 reg[ALRT]=0x0000
+ RECENT EVENT LOG (1/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0003 (100ms, jitter=-305us)
+ STATE  : HEALTHY         | HEALTH: 100% [####################]
+ SENSOR : RPM=1746.0 | I= 10.00 A | TEMP= 48.0 C | VIB= 1.20 mm/s | SB= -39.2 dB
+ ALERTS : NONE
+ MODBUS : unit=1 | reg[RPM]=1746 reg[I_cA]=1000 reg[T_dC]=480 reg[HLTH]=100 reg[ALRT]=0x0000
+ RECENT EVENT LOG (1/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0004 (100ms, jitter=110us)
+ STATE  : HEALTHY         | HEALTH: 100% [####################]
+ SENSOR : RPM=1746.0 | I= 10.00 A | TEMP= 48.0 C | VIB= 1.20 mm/s | SB= -39.3 dB
+ ALERTS : NONE
+ MODBUS : unit=1 | reg[RPM]=1746 reg[I_cA]=1000 reg[T_dC]=480 reg[HLTH]=100 reg[ALRT]=0x0000
+ RECENT EVENT LOG (1/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0005 (100ms, jitter=-118us)
+ STATE  : WARNING         | HEALTH:  75% [###############.....]
+ SENSOR : RPM=1634.4 | I= 15.80 A | TEMP= 72.2 C | VIB= 3.37 mm/s | SB= -40.5 dB
+ ALERTS : OVERLOAD
+ MODBUS : unit=1 | reg[RPM]=1634 reg[I_cA]=1580 reg[T_dC]=722 reg[HLTH]=75 reg[ALRT]=0x0002
+ RECENT EVENT LOG (2/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0006 (100ms, jitter=59us)
+ STATE  : WARNING         | HEALTH:  75% [###############.....]
+ SENSOR : RPM=1634.4 | I= 15.80 A | TEMP= 80.6 C | VIB= 3.37 mm/s | SB= -40.3 dB
+ ALERTS : OVERLOAD
+ MODBUS : unit=1 | reg[RPM]=1634 reg[I_cA]=1580 reg[T_dC]=806 reg[HLTH]=75 reg[ALRT]=0x0002
+ RECENT EVENT LOG (2/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0007 (100ms, jitter=-39us)
+ STATE  : WARNING         | HEALTH:  75% [###############.....]
+ SENSOR : RPM=1634.4 | I= 15.80 A | TEMP= 83.6 C | VIB= 3.37 mm/s | SB= -40.4 dB
+ ALERTS : OVERLOAD
+ MODBUS : unit=1 | reg[RPM]=1634 reg[I_cA]=1580 reg[T_dC]=836 reg[HLTH]=75 reg[ALRT]=0x0002
+ RECENT EVENT LOG (2/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0008 (100ms, jitter=-96us)
+ STATE  : WARNING         | HEALTH:  75% [###############.....]
+ SENSOR : RPM=1634.4 | I= 15.80 A | TEMP= 84.6 C | VIB= 3.37 mm/s | SB= -40.5 dB
+ ALERTS : OVERLOAD
+ MODBUS : unit=1 | reg[RPM]=1634 reg[I_cA]=1580 reg[T_dC]=846 reg[HLTH]=75 reg[ALRT]=0x0002
+ RECENT EVENT LOG (2/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0009 (100ms, jitter=115us)
+ STATE  : WARNING         | HEALTH:  75% [###############.....]
+ SENSOR : RPM=1634.4 | I= 15.80 A | TEMP= 85.0 C | VIB= 3.37 mm/s | SB= -40.4 dB
+ ALERTS : OVERLOAD
+ MODBUS : unit=1 | reg[RPM]=1634 reg[I_cA]=1580 reg[T_dC]=850 reg[HLTH]=75 reg[ALRT]=0x0002
+ RECENT EVENT LOG (2/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0010 (100ms, jitter=-57us)
+ STATE  : HEALTHY         | HEALTH: 100% [####################]
+ SENSOR : RPM=1746.0 | I= 10.00 A | TEMP= 61.0 C | VIB= 1.20 mm/s | SB= -39.5 dB
+ ALERTS : NONE
+ MODBUS : unit=1 | reg[RPM]=1746 reg[I_cA]=1000 reg[T_dC]=610 reg[HLTH]=100 reg[ALRT]=0x0000
+ RECENT EVENT LOG (3/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0011 (100ms, jitter=148us)
+ STATE  : HEALTHY         | HEALTH: 100% [####################]
+ SENSOR : RPM=1746.0 | I= 10.00 A | TEMP= 52.5 C | VIB= 1.20 mm/s | SB= -39.9 dB
+ ALERTS : NONE
+ MODBUS : unit=1 | reg[RPM]=1746 reg[I_cA]=1000 reg[T_dC]=525 reg[HLTH]=100 reg[ALRT]=0x0000
+ RECENT EVENT LOG (3/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0012 (100ms, jitter=-117us)
+ STATE  : HEALTHY         | HEALTH: 100% [####################]
+ SENSOR : RPM=1746.0 | I= 10.00 A | TEMP= 49.6 C | VIB= 1.20 mm/s | SB= -39.2 dB
+ ALERTS : NONE
+ MODBUS : unit=1 | reg[RPM]=1746 reg[I_cA]=1000 reg[T_dC]=496 reg[HLTH]=100 reg[ALRT]=0x0000
+ RECENT EVENT LOG (3/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0013 (100ms, jitter=134us)
+ STATE  : HEALTHY         | HEALTH: 100% [####################]
+ SENSOR : RPM=1746.0 | I= 10.00 A | TEMP= 48.6 C | VIB= 1.20 mm/s | SB= -39.1 dB
+ ALERTS : NONE
+ MODBUS : unit=1 | reg[RPM]=1746 reg[I_cA]=1000 reg[T_dC]=486 reg[HLTH]=100 reg[ALRT]=0x0000
+ RECENT EVENT LOG (3/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0014 (100ms, jitter=-168us)
+ STATE  : HEALTHY         | HEALTH: 100% [####################]
+ SENSOR : RPM=1746.0 | I= 10.00 A | TEMP= 48.2 C | VIB= 1.20 mm/s | SB= -39.7 dB
+ ALERTS : NONE
+ MODBUS : unit=1 | reg[RPM]=1746 reg[I_cA]=1000 reg[T_dC]=482 reg[HLTH]=100 reg[ALRT]=0x0000
+ RECENT EVENT LOG (3/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0015 (100ms, jitter=0us)
+ STATE  : CRITICAL        | HEALTH:  60% [############........]
+ SENSOR : RPM=1719.0 | I= 11.34 A | TEMP= 60.1 C | VIB= 2.78 mm/s | SB= -11.2 dB
+ ALERTS : BROKEN_ROTOR_BAR
+ MODBUS : unit=1 | reg[RPM]=1719 reg[I_cA]=1134 reg[T_dC]=601 reg[HLTH]=60 reg[ALRT]=0x0004
+ RECENT EVENT LOG (4/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0016 (100ms, jitter=-29us)
+ STATE  : CRITICAL        | HEALTH:  60% [############........]
+ SENSOR : RPM=1719.0 | I= 11.34 A | TEMP= 64.3 C | VIB= 2.79 mm/s | SB= -11.2 dB
+ ALERTS : BROKEN_ROTOR_BAR
+ MODBUS : unit=1 | reg[RPM]=1719 reg[I_cA]=1134 reg[T_dC]=643 reg[HLTH]=60 reg[ALRT]=0x0004
+ RECENT EVENT LOG (4/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0017 (100ms, jitter=-5us)
+ STATE  : CRITICAL        | HEALTH:  60% [############........]
+ SENSOR : RPM=1719.0 | I= 11.34 A | TEMP= 65.7 C | VIB= 2.79 mm/s | SB= -11.2 dB
+ ALERTS : BROKEN_ROTOR_BAR
+ MODBUS : unit=1 | reg[RPM]=1719 reg[I_cA]=1134 reg[T_dC]=657 reg[HLTH]=60 reg[ALRT]=0x0004
+ RECENT EVENT LOG (4/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0018 (100ms, jitter=152us)
+ STATE  : CRITICAL        | HEALTH:  60% [############........]
+ SENSOR : RPM=1719.0 | I= 11.34 A | TEMP= 66.2 C | VIB= 2.79 mm/s | SB= -11.2 dB
+ ALERTS : BROKEN_ROTOR_BAR
+ MODBUS : unit=1 | reg[RPM]=1719 reg[I_cA]=1134 reg[T_dC]=662 reg[HLTH]=60 reg[ALRT]=0x0004
+ RECENT EVENT LOG (4/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0019 (100ms, jitter=-83us)
+ STATE  : CRITICAL        | HEALTH:  60% [############........]
+ SENSOR : RPM=1719.0 | I= 11.34 A | TEMP= 66.4 C | VIB= 2.78 mm/s | SB= -11.2 dB
+ ALERTS : BROKEN_ROTOR_BAR
+ MODBUS : unit=1 | reg[RPM]=1719 reg[I_cA]=1134 reg[T_dC]=664 reg[HLTH]=60 reg[ALRT]=0x0004
+ RECENT EVENT LOG (4/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0020 (100ms, jitter=-109us)
+ STATE  : WARNING         | HEALTH:  70% [##############......]
+ SENSOR : RPM=1742.4 | I= 10.40 A | TEMP=101.4 C | VIB= 1.50 mm/s | SB= -41.0 dB
+ ALERTS : OVERHEAT
+ MODBUS : unit=1 | reg[RPM]=1742 reg[I_cA]=1040 reg[T_dC]=1014 reg[HLTH]=70 reg[ALRT]=0x0008
+ RECENT EVENT LOG (5/64):
+   [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+   [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0021 (100ms, jitter=8us)
+ STATE  : CRITICAL        | HEALTH:  50% [##########..........]
+ SENSOR : RPM=1742.4 | I= 10.40 A | TEMP=113.6 C | VIB= 1.50 mm/s | SB= -40.2 dB
+ ALERTS : OVERHEAT
+ MODBUS : unit=1 | reg[RPM]=1742 reg[I_cA]=1040 reg[T_dC]=1136 reg[HLTH]=50 reg[ALRT]=0x0008
+ RECENT EVENT LOG (6/64):
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+   [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+   [ 21504ms] CRITICAL       ( 50%) Transition WARNING -> CRITICAL | alerts=OVERHEAT | I=10.4A T=113.6C SB=-40.2dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0022 (100ms, jitter=178us)
+ STATE  : CRITICAL        | HEALTH:  50% [##########..........]
+ SENSOR : RPM=1742.4 | I= 10.40 A | TEMP=117.9 C | VIB= 1.50 mm/s | SB= -39.8 dB
+ ALERTS : OVERHEAT
+ MODBUS : unit=1 | reg[RPM]=1742 reg[I_cA]=1040 reg[T_dC]=1179 reg[HLTH]=50 reg[ALRT]=0x0008
+ RECENT EVENT LOG (6/64):
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+   [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+   [ 21504ms] CRITICAL       ( 50%) Transition WARNING -> CRITICAL | alerts=OVERHEAT | I=10.4A T=113.6C SB=-40.2dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0023 (100ms, jitter=-71us)
+ STATE  : CRITICAL        | HEALTH:  50% [##########..........]
+ SENSOR : RPM=1742.4 | I= 10.40 A | TEMP=119.4 C | VIB= 1.50 mm/s | SB= -41.4 dB
+ ALERTS : OVERHEAT
+ MODBUS : unit=1 | reg[RPM]=1742 reg[I_cA]=1040 reg[T_dC]=1194 reg[HLTH]=50 reg[ALRT]=0x0008
+ RECENT EVENT LOG (6/64):
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+   [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+   [ 21504ms] CRITICAL       ( 50%) Transition WARNING -> CRITICAL | alerts=OVERHEAT | I=10.4A T=113.6C SB=-40.2dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0024 (100ms, jitter=29us)
+ STATE  : CRITICAL        | HEALTH:  50% [##########..........]
+ SENSOR : RPM=1742.4 | I= 10.40 A | TEMP=119.9 C | VIB= 1.50 mm/s | SB= -39.0 dB
+ ALERTS : OVERHEAT
+ MODBUS : unit=1 | reg[RPM]=1742 reg[I_cA]=1040 reg[T_dC]=1199 reg[HLTH]=50 reg[ALRT]=0x0008
+ RECENT EVENT LOG (6/64):
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+   [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+   [ 21504ms] CRITICAL       ( 50%) Transition WARNING -> CRITICAL | alerts=OVERHEAT | I=10.4A T=113.6C SB=-40.2dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0025 (100ms, jitter=-62us)
+ STATE  : CRITICAL        | HEALTH:  50% [##########..........]
+ SENSOR : RPM=1742.4 | I= 10.40 A | TEMP=120.1 C | VIB= 1.50 mm/s | SB= -42.5 dB
+ ALERTS : OVERHEAT
+ MODBUS : unit=1 | reg[RPM]=1742 reg[I_cA]=1040 reg[T_dC]=1201 reg[HLTH]=50 reg[ALRT]=0x0008
+ RECENT EVENT LOG (6/64):
+   [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+   [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+   [ 21504ms] CRITICAL       ( 50%) Transition WARNING -> CRITICAL | alerts=OVERHEAT | I=10.4A T=113.6C SB=-40.2dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0026 (100ms, jitter=112us)
+ STATE  : EMERGENCY_STOP  | HEALTH:   0% [....................]
+ SENSOR : RPM=   2.0 | I= 50.60 A | TEMP=118.1 C | VIB= 3.48 mm/s | SB= -40.5 dB
+ ALERTS : STALL|OVERHEAT
+ MODBUS : unit=1 | reg[RPM]=2 reg[I_cA]=5060 reg[T_dC]=1181 reg[HLTH]=0 reg[ALRT]=0x0009
+ RECENT EVENT LOG (7/64):
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+   [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+   [ 21504ms] CRITICAL       ( 50%) Transition WARNING -> CRITICAL | alerts=OVERHEAT | I=10.4A T=113.6C SB=-40.2dB
+   [ 26624ms] EMERGENCY_STOP (  0%) Transition CRITICAL -> EMERGENCY_STOP | alerts=STALL|OVERHEAT | I=50.6A T=118.1C SB=-40.5dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0027 (100ms, jitter=-30us)
+ STATE  : EMERGENCY_STOP  | HEALTH:   0% [....................]
+ SENSOR : RPM=   2.0 | I= 50.60 A | TEMP=117.4 C | VIB= 3.48 mm/s | SB= -40.4 dB
+ ALERTS : STALL|OVERHEAT
+ MODBUS : unit=1 | reg[RPM]=2 reg[I_cA]=5060 reg[T_dC]=1174 reg[HLTH]=0 reg[ALRT]=0x0009
+ RECENT EVENT LOG (7/64):
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+   [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+   [ 21504ms] CRITICAL       ( 50%) Transition WARNING -> CRITICAL | alerts=OVERHEAT | I=10.4A T=113.6C SB=-40.2dB
+   [ 26624ms] EMERGENCY_STOP (  0%) Transition CRITICAL -> EMERGENCY_STOP | alerts=STALL|OVERHEAT | I=50.6A T=118.1C SB=-40.5dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0028 (100ms, jitter=-57us)
+ STATE  : EMERGENCY_STOP  | HEALTH:   0% [....................]
+ SENSOR : RPM=   2.0 | I= 50.60 A | TEMP=117.1 C | VIB= 3.48 mm/s | SB= -40.5 dB
+ ALERTS : STALL|OVERHEAT
+ MODBUS : unit=1 | reg[RPM]=2 reg[I_cA]=5060 reg[T_dC]=1171 reg[HLTH]=0 reg[ALRT]=0x0009
+ RECENT EVENT LOG (7/64):
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+   [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+   [ 21504ms] CRITICAL       ( 50%) Transition WARNING -> CRITICAL | alerts=OVERHEAT | I=10.4A T=113.6C SB=-40.2dB
+   [ 26624ms] EMERGENCY_STOP (  0%) Transition CRITICAL -> EMERGENCY_STOP | alerts=STALL|OVERHEAT | I=50.6A T=118.1C SB=-40.5dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0029 (100ms, jitter=-81us)
+ STATE  : EMERGENCY_STOP  | HEALTH:   0% [....................]
+ SENSOR : RPM=   2.0 | I= 50.60 A | TEMP=117.0 C | VIB= 3.48 mm/s | SB= -40.4 dB
+ ALERTS : STALL|OVERHEAT
+ MODBUS : unit=1 | reg[RPM]=2 reg[I_cA]=5060 reg[T_dC]=1170 reg[HLTH]=0 reg[ALRT]=0x0009
+ RECENT EVENT LOG (7/64):
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+   [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+   [ 21504ms] CRITICAL       ( 50%) Transition WARNING -> CRITICAL | alerts=OVERHEAT | I=10.4A T=113.6C SB=-40.2dB
+   [ 26624ms] EMERGENCY_STOP (  0%) Transition CRITICAL -> EMERGENCY_STOP | alerts=STALL|OVERHEAT | I=50.6A T=118.1C SB=-40.5dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0030 (100ms, jitter=42us)
+ STATE  : EMERGENCY_STOP  | HEALTH:   0% [....................]
+ SENSOR : RPM=   2.0 | I= 50.60 A | TEMP=117.0 C | VIB= 3.48 mm/s | SB= -40.5 dB
+ ALERTS : STALL|OVERHEAT
+ MODBUS : unit=1 | reg[RPM]=2 reg[I_cA]=5060 reg[T_dC]=1170 reg[HLTH]=0 reg[ALRT]=0x0009
+ RECENT EVENT LOG (7/64):
+   [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+   [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+   [ 21504ms] CRITICAL       ( 50%) Transition WARNING -> CRITICAL | alerts=OVERHEAT | I=10.4A T=113.6C SB=-40.2dB
+   [ 26624ms] EMERGENCY_STOP (  0%) Transition CRITICAL -> EMERGENCY_STOP | alerts=STALL|OVERHEAT | I=50.6A T=118.1C SB=-40.5dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0031 (100ms, jitter=175us)
+ STATE  : HEALTHY         | HEALTH: 100% [####################]
+ SENSOR : RPM=1746.0 | I= 10.00 A | TEMP= 72.2 C | VIB= 1.20 mm/s | SB= -38.6 dB
+ ALERTS : NONE
+ MODBUS : unit=1 | reg[RPM]=1746 reg[I_cA]=1000 reg[T_dC]=722 reg[HLTH]=100 reg[ALRT]=0x0000
+ RECENT EVENT LOG (8/64):
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+   [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+   [ 21504ms] CRITICAL       ( 50%) Transition WARNING -> CRITICAL | alerts=OVERHEAT | I=10.4A T=113.6C SB=-40.2dB
+   [ 26624ms] EMERGENCY_STOP (  0%) Transition CRITICAL -> EMERGENCY_STOP | alerts=STALL|OVERHEAT | I=50.6A T=118.1C SB=-40.5dB
+   [ 31744ms] HEALTHY        (100%) Transition EMERGENCY_STOP -> HEALTHY | alerts=NONE | I=10.0A T=72.2C SB=-38.6dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0032 (100ms, jitter=-195us)
+ STATE  : HEALTHY         | HEALTH: 100% [####################]
+ SENSOR : RPM=1746.0 | I= 10.00 A | TEMP= 56.5 C | VIB= 1.20 mm/s | SB= -40.4 dB
+ ALERTS : NONE
+ MODBUS : unit=1 | reg[RPM]=1746 reg[I_cA]=1000 reg[T_dC]=565 reg[HLTH]=100 reg[ALRT]=0x0000
+ RECENT EVENT LOG (8/64):
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+   [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+   [ 21504ms] CRITICAL       ( 50%) Transition WARNING -> CRITICAL | alerts=OVERHEAT | I=10.4A T=113.6C SB=-40.2dB
+   [ 26624ms] EMERGENCY_STOP (  0%) Transition CRITICAL -> EMERGENCY_STOP | alerts=STALL|OVERHEAT | I=50.6A T=118.1C SB=-40.5dB
+   [ 31744ms] HEALTHY        (100%) Transition EMERGENCY_STOP -> HEALTHY | alerts=NONE | I=10.0A T=72.2C SB=-38.6dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0033 (100ms, jitter=144us)
+ STATE  : HEALTHY         | HEALTH: 100% [####################]
+ SENSOR : RPM=1746.0 | I= 10.00 A | TEMP= 51.0 C | VIB= 1.20 mm/s | SB= -38.9 dB
+ ALERTS : NONE
+ MODBUS : unit=1 | reg[RPM]=1746 reg[I_cA]=1000 reg[T_dC]=510 reg[HLTH]=100 reg[ALRT]=0x0000
+ RECENT EVENT LOG (8/64):
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+   [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+   [ 21504ms] CRITICAL       ( 50%) Transition WARNING -> CRITICAL | alerts=OVERHEAT | I=10.4A T=113.6C SB=-40.2dB
+   [ 26624ms] EMERGENCY_STOP (  0%) Transition CRITICAL -> EMERGENCY_STOP | alerts=STALL|OVERHEAT | I=50.6A T=118.1C SB=-40.5dB
+   [ 31744ms] HEALTHY        (100%) Transition EMERGENCY_STOP -> HEALTHY | alerts=NONE | I=10.0A T=72.2C SB=-38.6dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0034 (100ms, jitter=-38us)
+ STATE  : HEALTHY         | HEALTH: 100% [####################]
+ SENSOR : RPM=1746.0 | I= 10.00 A | TEMP= 49.0 C | VIB= 1.21 mm/s | SB= -41.6 dB
+ ALERTS : NONE
+ MODBUS : unit=1 | reg[RPM]=1746 reg[I_cA]=1000 reg[T_dC]=490 reg[HLTH]=100 reg[ALRT]=0x0000
+ RECENT EVENT LOG (8/64):
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+   [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+   [ 21504ms] CRITICAL       ( 50%) Transition WARNING -> CRITICAL | alerts=OVERHEAT | I=10.4A T=113.6C SB=-40.2dB
+   [ 26624ms] EMERGENCY_STOP (  0%) Transition CRITICAL -> EMERGENCY_STOP | alerts=STALL|OVERHEAT | I=50.6A T=118.1C SB=-40.5dB
+   [ 31744ms] HEALTHY        (100%) Transition EMERGENCY_STOP -> HEALTHY | alerts=NONE | I=10.0A T=72.2C SB=-38.6dB
+------------------------------------------------------------------------
+ MOTORGUARD-QNX 8.0 LIVE DASHBOARD | ID=QNX-MOTOR-01 | TICK=0035 (100ms, jitter=83us)
+ STATE  : HEALTHY         | HEALTH: 100% [####################]
+ SENSOR : RPM=1746.0 | I= 10.00 A | TEMP= 48.4 C | VIB= 1.20 mm/s | SB= -39.6 dB
+ ALERTS : NONE
+ MODBUS : unit=1 | reg[RPM]=1746 reg[I_cA]=1000 reg[T_dC]=484 reg[HLTH]=100 reg[ALRT]=0x0000
+ RECENT EVENT LOG (8/64):
+   [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+   [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+   [ 21504ms] CRITICAL       ( 50%) Transition WARNING -> CRITICAL | alerts=OVERHEAT | I=10.4A T=113.6C SB=-40.2dB
+   [ 26624ms] EMERGENCY_STOP (  0%) Transition CRITICAL -> EMERGENCY_STOP | alerts=STALL|OVERHEAT | I=50.6A T=118.1C SB=-40.5dB
+   [ 31744ms] HEALTHY        (100%) Transition EMERGENCY_STOP -> HEALTHY | alerts=NONE | I=10.0A T=72.2C SB=-38.6dB
+
+=== Final Summary after 35 ticks ===
+=== Event Log (8 entries) ===
+  [  1024ms] HEALTHY        (100%) Transition HEALTHY -> HEALTHY | alerts=NONE | I=10.0A T=48.0C SB=-39.4dB
+  [  5120ms] WARNING        ( 75%) Transition HEALTHY -> WARNING | alerts=OVERLOAD | I=15.8A T=72.2C SB=-40.5dB
+  [ 10240ms] HEALTHY        (100%) Transition WARNING -> HEALTHY | alerts=NONE | I=10.0A T=61.0C SB=-39.5dB
+  [ 15360ms] CRITICAL       ( 60%) Transition HEALTHY -> CRITICAL | alerts=BROKEN_ROTOR_BAR | I=11.3A T=60.1C SB=-11.2dB
+  [ 20480ms] WARNING        ( 70%) Transition CRITICAL -> WARNING | alerts=OVERHEAT | I=10.4A T=101.4C SB=-41.0dB
+  [ 21504ms] CRITICAL       ( 50%) Transition WARNING -> CRITICAL | alerts=OVERHEAT | I=10.4A T=113.6C SB=-40.2dB
+  [ 26624ms] EMERGENCY_STOP (  0%) Transition CRITICAL -> EMERGENCY_STOP | alerts=STALL|OVERHEAT | I=50.6A T=118.1C SB=-40.5dB
+  [ 31744ms] HEALTHY        (100%) Transition EMERGENCY_STOP -> HEALTHY | alerts=NONE | I=10.0A T=72.2C SB=-38.6dB

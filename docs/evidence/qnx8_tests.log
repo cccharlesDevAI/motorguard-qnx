@@ -1,0 +1,23 @@
+QNX qnxqemu 8.0.0 2026/06/05-16:26:03EDT x86pc x86_64
+=== MotorGuard-QNX Automated Test Suite ===
+  [PASS] KissFFT MCSA detector initialized
+  [PASS] Healthy motor triggers 0 false-positive alerts
+  [PASS] Healthy motor reports STATE_HEALTHY (100%)
+  [PASS] KissFFT fundamental locks onto 60 Hz supply
+  [PASS] Healthy motor MCSA sidebands stay below -30 dB
+  [PASS] Injected OVERLOAD detected by RMS threshold
+  [PASS] OVERLOAD sets monitor to WARNING
+  [PASS] Injected BROKEN_ROTOR_BAR detected via KissFFT MCSA sidebands
+  [PASS] Broken rotor bar sideband ratio exceeds -26 dB
+  [PASS] BROKEN_ROTOR_BAR escalates monitor to CRITICAL
+  [PASS] Injected OVERHEAT detected
+  [PASS] Critical overheat (>=110C) triggers CRITICAL
+  [PASS] Injected STALL (locked rotor) detected
+  [PASS] STALL triggers EMERGENCY_STOP
+  [PASS] nanoMODBUS RTU client <-> server read holding registers succeeds (CRC16 valid)
+  [PASS] nanoMODBUS register reports EMERGENCY_STOP
+  [PASS] nanoMODBUS register bitmask includes ALERT_STALL
+  [PASS] Motor recovers cleanly to STATE_HEALTHY
+  [PASS] Event log recorded all state/alert transitions
+
+Summary: 19 passed, 0 failed
