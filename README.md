@@ -18,12 +18,18 @@ Planned architecture (to be built after Day 1 environment setup):
 - **Target:** `QNX SDP 8.0 Quick Start Target Image for QEMU` (`x86_64`)
 - **Compiler:** `qcc` (`gcc_ntox86_64`)
 
+### Build & Run (Linux Host — Day 2 Core)
+
+```bash
+make && make test && make demo
+```
+
 ### Build & Run (QNX 8.0 + QEMU)
 
 ```bash
-# 1. Load QNX 8.0 SDP environment
+# 1. Load QNX 8.0 SDP environment & cross-compile with qcc
 source ~/qnx800/qnxsdp-env.sh
-qcc -V
+make clean && make TARGET=qnx CC=qcc QCC_ARCH=-Vgcc_ntox86_64
 
 # 2. Unpack & launch QNX 8.0 QEMU Quick Start Target Image
 cd ~/qnx800/images/qemu
@@ -55,4 +61,5 @@ mkqnximage --run
 
 ## Status
 
-- **Day 1:** Repository initialized locally with architecture plan & open-source survey. Awaiting myQNX / QNX Everywhere license activation (QNX Software Center) and GitHub remote creation (`bbbrey98/motorguard-qnx`).
+- **Day 1:** Repository created (`https://github.com/cccharlesDevAI/motorguard-qnx`), QEMU 8.2.2 installed on host, open-source survey completed (`nanoMODBUS` MIT + `KissFFT` BSD-3-Clause).
+- **Day 2 (Core C99):** Virtual 3-phase motor simulator, KissFFT MCSA spectral detector, Machine Health Monitor + ring-buffer event log, and nanoMODBUS RTU telemetry built and verified (`19/19` tests passing with `gcc -std=c99 -Wall -Wextra`, ready to cross-compile with `qcc` for QNX 8.0).
