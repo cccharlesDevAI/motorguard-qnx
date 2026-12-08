@@ -18,24 +18,28 @@ Planned architecture (to be built after Day 1 environment setup):
 - **Target:** `QNX SDP 8.0 Quick Start Target Image for QEMU` (`x86_64`)
 - **Compiler:** `qcc` (`gcc_ntox86_64`)
 
-### Build & Run (Linux Host — Day 2 Core)
+### Build & Run (Linux Host — Days 2–5)
 
 ```bash
-make && make test && make demo
+make && make test && make rt
 ```
 
-### Build & Run (QNX 8.0 + QEMU)
+### Build & Run (QNX 8.0 + QEMU — Days 1–5)
 
 ```bash
 # 1. Load QNX 8.0 SDP environment & cross-compile with qcc
 source ~/qnx800/qnxsdp-env.sh
 make clean && make TARGET=qnx CC=qcc QCC_ARCH=-Vgcc_ntox86_64
 
-# 2. Unpack & launch QNX 8.0 QEMU Quick Start Target Image
-cd ~/qnx800/images/qemu
-./unpack_qemu_image.sh
-cd qemu
-mkqnximage --run
+# 2. Launch QNX 8.0 in QEMU (KVM + virtio-net + serial console)
+qemu-system-x86_64 -enable-kvm -m 2G -smp 4 -cpu host \
+  -drive file=~/qnx800/images/qemu/qemu/output/disk-qemu,format=raw,if=ide,index=0 \
+  -netdev user,id=net0,hostfwd=tcp:127.0.0.1:22222-:22 \
+  -device virtio-net-pci,netdev=net0 -nographic
+
+# 3. Inside QNX 8.0 (qnxuser/qnxuser), run the 100ms RT loop + live dashboard:
+/tmp/mg/test_motorguard
+/tmp/mg/motorguard_rt --ticks 35        # serial log mode (add --ansi for full-screen refresh)
 ```
 
 ## Reusable Open-Source Code Survey (Day 1)
@@ -61,5 +65,8 @@ mkqnximage --run
 
 ## Status
 
-- **Day 1:** Repository created (`https://github.com/cccharlesDevAI/motorguard-qnx`), QEMU 8.2.2 installed on host, open-source survey completed (`nanoMODBUS` MIT + `KissFFT` BSD-3-Clause).
-- **Day 2 (Core C99):** Virtual 3-phase motor simulator, KissFFT MCSA spectral detector, Machine Health Monitor + ring-buffer event log, and nanoMODBUS RTU telemetry built and verified (`19/19` tests passing with `gcc -std=c99 -Wall -Wextra`, ready to cross-compile with `qcc` for QNX 8.0).
+- **Day 1:** Repository created (`https://github.com/cccharlesDevAI/motorguard-qnx`), QEMU 8.2.2 + KVM configured, QNX SDP 8.0 + Quick Start Target Image installed, open-source survey completed (`nanoMODBUS` MIT + `KissFFT` BSD-3-Clause).
+- **Day 2 (Core C99):** Virtual 3-phase motor simulator, KissFFT MCSA spectral detector, Machine Health Monitor + ring-buffer event log, and nanoMODBUS RTU telemetry built (`19/19` tests passing).
+- **Day 3 (QNX 8.0 Execution):** Cross-compiled cleanly with `qcc -Vgcc_ntox86_64` (0 errors, 0 warnings) and verified natively inside `QNX qnxqemu 8.0.0 x86pc x86_64` (`19/19` tests passing, all 5 fault scenarios detected).
+- **Day 4 (100 ms Real-Time Loop):** Periodic 100 ms QNX Neutrino timer (`ChannelCreate` + `timer_create(CLOCK_MONOTONIC)` + `MsgReceivePulse`) with dynamic fault transitions (`NONE -> OVERLOAD -> NONE -> BROKEN_ROTOR_BAR -> OVERHEAT -> STALL -> NONE`).
+- **Day 5 (Live Dashboard):** Real-time serial/terminal dashboard (`motorguard_rt`) displaying machine state, health score bar, RPM, current, temperature, vibration, MCSA sideband dB, active alerts, nanoMODBUS registers, and the 64-entry event log at every 100 ms tick.

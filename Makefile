@@ -24,16 +24,20 @@ CORE_SRCS = \
 BUILD_DIR = build
 DEMO_BIN = $(BUILD_DIR)/motorguard_demo
 TEST_BIN = $(BUILD_DIR)/test_motorguard
+RT_BIN   = $(BUILD_DIR)/motorguard_rt
 
-.PHONY: all demo test clean
+.PHONY: all demo rt test clean
 
-all: $(DEMO_BIN) $(TEST_BIN)
+all: $(DEMO_BIN) $(TEST_BIN) $(RT_BIN)
 
 $(BUILD_DIR):
 	mkdir -p $(BUILD_DIR)
 
 $(DEMO_BIN): $(BUILD_DIR) $(CORE_SRCS) $(VENDOR_SRCS) src/main.c
 	$(CC) $(CFLAGS) $(CORE_SRCS) $(VENDOR_SRCS) src/main.c -o $@ $(LDFLAGS)
+
+$(RT_BIN): $(BUILD_DIR) $(CORE_SRCS) $(VENDOR_SRCS) src/rt_dashboard.c src/motorguard_rt.c
+	$(CC) $(CFLAGS) $(CORE_SRCS) $(VENDOR_SRCS) src/rt_dashboard.c src/motorguard_rt.c -o $@ $(LDFLAGS)
 
 $(TEST_BIN): $(BUILD_DIR) $(CORE_SRCS) $(VENDOR_SRCS) tests/test_motorguard.c
 	$(CC) $(CFLAGS) $(CORE_SRCS) $(VENDOR_SRCS) tests/test_motorguard.c -o $@ $(LDFLAGS)
@@ -43,6 +47,9 @@ test: $(TEST_BIN)
 
 demo: $(DEMO_BIN)
 	./$(DEMO_BIN)
+
+rt: $(RT_BIN)
+	./$(RT_BIN)
 
 clean:
 	rm -rf $(BUILD_DIR)
